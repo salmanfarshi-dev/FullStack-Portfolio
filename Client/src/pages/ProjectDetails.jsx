@@ -93,8 +93,13 @@ const studentDeskProject = {
   ],
   liveUrl: "https://student-desk-rust.vercel.app",
   githubUrl: "https://github.com/salmanfarshi-dev/StudentDesk",
-  thumbnail: "",
-  images: [],
+  thumbnail: "/studentdask.png",
+  images: [
+    "/studentdash (1).png",
+    "/studentdash (2).png",
+    "/studentdash (3).png",
+    "/studentdash (4).png",
+  ],
 };
 
 // --------------------------------------------------
@@ -123,8 +128,13 @@ const yumoraProject = {
   ],
   liveUrl: "https://yumora-project.vercel.app/",
   githubUrl: "https://github.com/salmanfarshi-dev/Yumora",
-  thumbnail: "",
-  images: [],
+  thumbnail: "/Ymora.png",
+  images: [
+    "/Yumora (1).png",
+    "/Yumora (2).png",
+    "/Yumora (3).png",
+    "/Yumora (4).png",
+  ],
 };
 
 // --------------------------------------------------
