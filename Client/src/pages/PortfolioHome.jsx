@@ -96,6 +96,268 @@ const staticProjects = [
     featured: true,
     isStatic: true,
   },
+
+
+{
+  id: "kaps-lock-technologies-static",
+  slug: "kaps-lock-technologies",
+  name: "KapsLock Technologies",
+  category: "Landing Page",
+  description:
+    "A modern multi-page website for an IT solutions company, built with React and Tailwind CSS. It showcases company services, projects, team members, achievements, testimonials, and contact information through a responsive interface. Includes interactive sliders, smooth animations, and Firebase-powered contact form integration.",
+  technologies: [
+    "React",
+    "JavaScript",
+    "Tailwind CSS",
+    "React Router",
+    "HeroUI",
+    "Framer Motion",
+    "Swiper",
+    "Firebase",
+  ],
+  github: "https://github.com/salmanfarshi-dev/Kaps-Lock-Technologies",
+  live: "https://kaps-lock-technologies-kappa.vercel.app/",
+  thumbnail: "",
+  featured: false,
+  isStatic: true,
+},
+
+{
+  id: "blooming-oasis-static",
+  slug: "blooming-oasis",
+  name: "Blooming Oasis",
+  category: "Landing Page",
+  description:
+    "A nature-inspired multi-page plant shop website built with HTML, CSS, and JavaScript. It features a responsive storefront, plant product details, an interactive plant recommendation quiz, curated plant collections, and a simulated plant chat interface. Designed with a clean botanical aesthetic and a responsive layout for a smooth browsing experience.",
+  technologies: [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+  ],
+  github:
+    "https://github.com/salmanfarshi-dev/Blooming-Oasis",
+  live:
+    "https://blooming-oasis-livid.vercel.app/",
+  thumbnail: "",
+  featured: false,
+  isStatic: true,
+},
+
+{
+  id: "wizia-static",
+  slug: "wizia",
+  name: "Wizia",
+  category: "Landing Page",
+  description:
+    "A modern AI-powered sales development platform landing page built with React and Tailwind CSS. It features a responsive navigation system, AI SDR service presentation, trusted partner logos, feature highlights, email strategy sections, performance statistics, testimonial sliders, and engaging call-to-action sections. Designed with a clean dark teal interface and vibrant cyan accents.",
+  technologies: [
+    "React",
+    "JavaScript",
+    "Tailwind CSS",
+    "Material UI",
+    "HeroUI",
+    "Swiper",
+    "React Icons",
+  ],
+  github:
+    "https://github.com/salmanfarshi-dev/wizia",
+  live:
+    "https://wizia-chi.vercel.app/",
+  thumbnail: "",
+  featured: false,
+  isStatic: true,
+},
+
+{
+  id: "finance-static",
+  slug: "finance",
+  name: "Finance",
+  category: "Landing Page",
+  description:
+    "A modern crypto finance landing page built with React and Tailwind CSS. The website presents a Cardano-powered debit card concept, featuring crypto payment solutions, virtual and physical card showcases, business services, customer testimonials, and an interactive FAQ section. Designed with a dark interface, purple gradients, and a responsive layout.",
+  technologies: [
+    "React",
+    "JavaScript",
+    "Tailwind CSS",
+    "HeroUI",
+    "Motion",
+    "React Icons",
+    "Vite",
+  ],
+  github:
+    "https://github.com/salmanfarshi-dev/Finance",
+  live:
+    "https://finance-iota-green.vercel.app/",
+  thumbnail: "",
+  featured: false,
+  isStatic: true,
+},
+
+{
+  id: "degic-static",
+  slug: "degic",
+  name: "Degic",
+  category: "Landing Page",
+  description:
+    "A modern creative presentation and design landing page built with React and Tailwind CSS. It features a responsive navigation system, illustration-based hero section, service category cards, interactive content slider, brand logo carousel, feature showcases, video presentation, blog cards, and a call-to-action section. Designed with a clean layout, vibrant purple accents, and responsive components.",
+  technologies: [
+    "React",
+    "JavaScript",
+    "Tailwind CSS",
+    "Material UI",
+    "Swiper",
+    "React Icons",
+    "Vite",
+  ],
+  github:
+    "https://github.com/salmanfarshi-dev/Degic",
+  live:
+    "https://salmanfarshi-dev.github.io/Degic/",
+  thumbnail: "",
+  featured: false,
+  isStatic: true,
+},
+
+{
+  id: "agency-static",
+  slug: "agency",
+  name: "Agenc",
+  category: "Landing Page",
+  description:
+    "A modern digital creative agency website built with React and Tailwind CSS. It showcases creative services including web design, web development, video editing, motion graphics, 3D animation, and digital marketing. Features a hero section, success statistics, service cards, portfolio showcase, agency benefits, client testimonials, a free quote form UI, and a responsive footer.",
+  technologies: [
+    "React",
+    "JavaScript",
+    "Tailwind CSS",
+    "React Icons",
+    "Vite",
+  ],
+  github:
+    "https://github.com/salmanfarshi-dev/Agency",
+  live:
+    "https://salmanfarshi-dev.github.io/Agency/",
+  thumbnail: "",
+  featured: false,
+  isStatic: true,
+},
+
+{
+  id: "nexcent-static",
+  slug: "nexcent",
+  name: "Nexcent",
+  category: "Landing Page",
+  description:
+    "A clean and modern responsive business landing page built with HTML, CSS, and Bootstrap 5. Designed for a membership management platform, it features a hero section, client logo showcase, community membership cards, business statistics, customer testimonials, blog highlights, call-to-action sections, and a multi-column footer. Includes responsive layouts for mobile, tablet, and desktop screens.",
+  technologies: [
+    "HTML5",
+    "CSS3",
+    "Bootstrap 5",
+    "JavaScript",
+    "Font Awesome",
+  ],
+  github:
+    "https://github.com/salmanfarshi-dev/Nexcent",
+  live:
+    "https://salmanfarshi-dev.github.io/Nexcent/",
+  thumbnail: "",
+  featured: false,
+  isStatic: true,
+},
+
+{
+  id: "innovate-static",
+  slug: "innovate",
+  name: "Innovate",
+  category: "Landing Page",
+  description:
+    "A modern digital agency and business website built with HTML, CSS, Bootstrap 5, and JavaScript. It features a responsive navigation system, hero banner, business success statistics, service showcase, why choose us section, strategy and impact highlights, pricing plans, client testimonials, blog cards, and a multi-column footer. Designed with a professional layout, purple and green accents, and responsive styling.",
+  technologies: [
+    "HTML5",
+    "CSS3",
+    "Bootstrap 5",
+    "JavaScript",
+    "Font Awesome",
+  ],
+  github:
+    "https://github.com/salmanfarshi-dev/Innovate",
+  live:
+    "https://salmanfarshi-dev.github.io/Innovate/",
+  thumbnail: "",
+  featured: false,
+  isStatic: true,
+},
+
+{
+  id: "finsweet-static",
+  slug: "finsweet",
+  name: "Finsweet",
+  category: "Landing Page",
+  description:
+    "A modern creative web design agency landing page built with HTML, CSS, and Bootstrap 5. It features a responsive navigation system, startup-focused hero section, work process showcase, interactive project portfolio with hover effects, service benefits, client testimonials, FAQ accordion, inquiry form UI, blog section, and contact information. Designed with a clean professional layout and responsive styling for all screen sizes.",
+  technologies: [
+    "HTML5",
+    "CSS3",
+    "Bootstrap 5",
+    "JavaScript",
+    "Font Awesome",
+    "Google Fonts",
+  ],
+  github:
+    "https://github.com/salmanfarshi-dev/Finsweet",
+  live:
+    "https://salmanfarshi-dev.github.io/Finsweet/",
+  thumbnail: "",
+  featured: false,
+  isStatic: true,
+},
+
+{
+  id: "creatives-static",
+  slug: "creatives",
+  name: "Creatives",
+  category: "Landing Page",
+  description:
+    "A modern career development and skills platform landing page built with HTML, CSS, and Bootstrap 5. It helps present a platform focused on connecting talent with career opportunities through skill discovery, commercial awareness, employability development, networking, and personalized CV guidance. Features partner logos, career statistics, service highlights, customer testimonials, and a responsive layout.",
+  technologies: [
+    "HTML5",
+    "CSS3",
+    "Bootstrap 5",
+    "JavaScript",
+    "Font Awesome",
+    "Google Fonts",
+  ],
+  github:
+    "https://github.com/salmanfarshi-dev/Creatives",
+  live:
+    "https://salmanfarshi-dev.github.io/Creatives/",
+  thumbnail: "",
+  featured: false,
+  isStatic: true,
+},
+
+{
+  id: "petroil-static",
+  slug: "petroil",
+  name: "Petroil",
+  category: "Landing Page",
+  description:
+    "A professional oil and gas industry corporate landing page built with HTML, CSS, and JavaScript. It features a company introduction, industrial image gallery, oil and gas service showcases, company overview, partner logos, blog highlights, location map, contact call-to-action, and a detailed footer. Includes image hover effects, interactive navigation styling, and responsive layouts for mobile and desktop screens.",
+  technologies: [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "Font Awesome",
+    "Google Fonts",
+  ],
+  github:
+    "https://github.com/salmanfarshi-dev/Petroil",
+  live:
+    "https://salmanfarshi-dev.github.io/Petroil/",
+  thumbnail: "",
+  featured: false,
+  isStatic: true,
+},
+
   {
     id: "calculator-static",
     slug: "calculator",
@@ -743,14 +1005,25 @@ const PortfolioHome = () => {
                 {/* Image Glow Shadow */}
                 <div className="absolute bottom-[5%] left-[22%] h-[20%] w-[58%] rounded-full bg-cyan-400/30 blur-[55px]" />
 
-                {/* Your Image */}
-                <div className="absolute inset-0 z-10 flex items-end justify-center">
-                  <img
-                    src="/salman-farshi.png"
-                    alt="Salman Farshi"
-                    className="h-[96%] w-full object-contain object-bottom drop-shadow-[0_15px_35px_rgba(0,0,0,0.5)]"
-                  />
-                </div>
+               
+{/* Your Image - Animated Entrance */}
+<motion.div
+  initial={{ opacity: 0, y: 100, scale: 0.94 }}
+  animate={{ opacity: 1, y: 0, scale: 1 }}
+  transition={{
+    duration: 1.2,
+    delay: 0.4,
+    ease: [0.22, 1, 0.36, 1],
+  }}
+  className="absolute inset-0 z-10 flex items-end justify-center"
+>
+  <img
+    src="/salman-farshi.png"
+    alt="Salman Farshi"
+    className="h-[96%] w-full object-contain object-bottom drop-shadow-[0_15px_35px_rgba(0,0,0,0.5)]"
+  />
+</motion.div>
+
 
                 {/* Signature */}
               </div>
