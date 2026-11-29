@@ -117,7 +117,7 @@ const staticProjects = [
   ],
   github: "https://github.com/salmanfarshi-dev/Kaps-Lock-Technologies",
   live: "https://kaps-lock-technologies-kappa.vercel.app/",
-  thumbnail: "",
+  thumbnail: "/landing (1).png",
   featured: false,
   isStatic: true,
 },
@@ -138,7 +138,7 @@ const staticProjects = [
     "https://github.com/salmanfarshi-dev/Blooming-Oasis",
   live:
     "https://blooming-oasis-livid.vercel.app/",
-  thumbnail: "",
+  thumbnail: "/landing (2).png",
   featured: false,
   isStatic: true,
 },
@@ -163,7 +163,7 @@ const staticProjects = [
     "https://github.com/salmanfarshi-dev/wizia",
   live:
     "https://wizia-chi.vercel.app/",
-  thumbnail: "",
+  thumbnail: "/landing (3).png",
   featured: false,
   isStatic: true,
 },
@@ -188,7 +188,7 @@ const staticProjects = [
     "https://github.com/salmanfarshi-dev/Finance",
   live:
     "https://finance-iota-green.vercel.app/",
-  thumbnail: "",
+  thumbnail: "/landing (4).png",
   featured: false,
   isStatic: true,
 },
@@ -213,11 +213,54 @@ const staticProjects = [
     "https://github.com/salmanfarshi-dev/Degic",
   live:
     "https://salmanfarshi-dev.github.io/Degic/",
-  thumbnail: "",
+  thumbnail: "/landing (5).png",
   featured: false,
   isStatic: true,
 },
+ {
+    id: "counter-static",
+    slug: "counter",
+    name: "Animated Counter",
+    category: "Mini Projects",
+    description:
+      "A lightweight animated counter project built with HTML, CSS, and JavaScript. It features three dynamic counters displaying 100K, 500+, and 50% with different counting speeds, colorful CSS animations, and a responsive circular layout.",
+    technologies: ["HTML5", "CSS3", "JavaScript"],
+    github: "https://github.com/salmanfarshi-dev/counter",
+    live: "https://salmanfarshi-dev.github.io/counter/",
+    thumbnail: "/counter.png",
+    featured: false,
+    isStatic: true,
+  },
 
+  {
+    id: "matching-game-static",
+    slug: "matching-game",
+    name: "Number Matching Game",
+    category: "Mini Projects",
+    description:
+      "An interactive two-player Number Matching Game built with HTML, CSS, and JavaScript. The first player selects a secret number between 1 and 10, while the second player gets three chances to guess it correctly. Features input validation, win and lose messages, and a restart option with a responsive gradient UI.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "Font Awesome"],
+    github: "https://github.com/salmanfarshi-dev/Matching-Game",
+    live: "https://salmanfarshi-dev.github.io/Matching-Game/",
+    thumbnail: "/game.png",
+    featured: false,
+    isStatic: true,
+  },
+
+  {
+    id: "todo-list-static",
+    slug: "todo-list",
+    name: "Todo List App",
+    category: "Mini Projects",
+    description:
+      "A simple and interactive Todo List App built with HTML, CSS, JavaScript, and Bootstrap. Users can create posts with their name and caption, edit existing posts, and delete them. Includes basic input validation and a responsive interface.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "Bootstrap", "Font Awesome"],
+    github: "https://github.com/salmanfarshi-dev/Todo-list",
+    live: "https://salmanfarshi-dev.github.io/Todo-list/",
+    thumbnail: "/todo-list.png",
+    featured: false,
+    isStatic: true,
+  },
 {
   id: "agency-static",
   slug: "agency",
@@ -236,7 +279,7 @@ const staticProjects = [
     "https://github.com/salmanfarshi-dev/Agency",
   live:
     "https://salmanfarshi-dev.github.io/Agency/",
-  thumbnail: "",
+  thumbnail: "/landing (6).png",
   featured: false,
   isStatic: true,
 },
@@ -259,7 +302,7 @@ const staticProjects = [
     "https://github.com/salmanfarshi-dev/Nexcent",
   live:
     "https://salmanfarshi-dev.github.io/Nexcent/",
-  thumbnail: "",
+  thumbnail: "/landing (7).png",
   featured: false,
   isStatic: true,
 },
@@ -282,7 +325,7 @@ const staticProjects = [
     "https://github.com/salmanfarshi-dev/Innovate",
   live:
     "https://salmanfarshi-dev.github.io/Innovate/",
-  thumbnail: "",
+  thumbnail: "/landing (8).png",
   featured: false,
   isStatic: true,
 },
@@ -306,57 +349,12 @@ const staticProjects = [
     "https://github.com/salmanfarshi-dev/Finsweet",
   live:
     "https://salmanfarshi-dev.github.io/Finsweet/",
-  thumbnail: "",
+  thumbnail: "/landing (9).png",
   featured: false,
   isStatic: true,
 },
 
-{
-  id: "creatives-static",
-  slug: "creatives",
-  name: "Creatives",
-  category: "Landing Page",
-  description:
-    "A modern career development and skills platform landing page built with HTML, CSS, and Bootstrap 5. It helps present a platform focused on connecting talent with career opportunities through skill discovery, commercial awareness, employability development, networking, and personalized CV guidance. Features partner logos, career statistics, service highlights, customer testimonials, and a responsive layout.",
-  technologies: [
-    "HTML5",
-    "CSS3",
-    "Bootstrap 5",
-    "JavaScript",
-    "Font Awesome",
-    "Google Fonts",
-  ],
-  github:
-    "https://github.com/salmanfarshi-dev/Creatives",
-  live:
-    "https://salmanfarshi-dev.github.io/Creatives/",
-  thumbnail: "",
-  featured: false,
-  isStatic: true,
-},
 
-{
-  id: "petroil-static",
-  slug: "petroil",
-  name: "Petroil",
-  category: "Landing Page",
-  description:
-    "A professional oil and gas industry corporate landing page built with HTML, CSS, and JavaScript. It features a company introduction, industrial image gallery, oil and gas service showcases, company overview, partner logos, blog highlights, location map, contact call-to-action, and a detailed footer. Includes image hover effects, interactive navigation styling, and responsive layouts for mobile and desktop screens.",
-  technologies: [
-    "HTML5",
-    "CSS3",
-    "JavaScript",
-    "Font Awesome",
-    "Google Fonts",
-  ],
-  github:
-    "https://github.com/salmanfarshi-dev/Petroil",
-  live:
-    "https://salmanfarshi-dev.github.io/Petroil/",
-  thumbnail: "",
-  featured: false,
-  isStatic: true,
-},
 
   {
     id: "calculator-static",
@@ -429,7 +427,52 @@ const staticProjects = [
     featured: false,
     isStatic: true,
   },
+{
+  id: "creatives-static",
+  slug: "creatives",
+  name: "Creatives",
+  category: "Landing Page",
+  description:
+    "A modern career development and skills platform landing page built with HTML, CSS, and Bootstrap 5. It helps present a platform focused on connecting talent with career opportunities through skill discovery, commercial awareness, employability development, networking, and personalized CV guidance. Features partner logos, career statistics, service highlights, customer testimonials, and a responsive layout.",
+  technologies: [
+    "HTML5",
+    "CSS3",
+    "Bootstrap 5",
+    "JavaScript",
+    "Font Awesome",
+    "Google Fonts",
+  ],
+  github:
+    "https://github.com/salmanfarshi-dev/Creatives",
+  live:
+    "https://salmanfarshi-dev.github.io/Creatives/",
+  thumbnail: "/landing (10).png",
+  featured: false,
+  isStatic: true,
+},
 
+{
+  id: "petroil-static",
+  slug: "petroil",
+  name: "Petroil",
+  category: "Landing Page",
+  description:
+    "A professional oil and gas industry corporate landing page built with HTML, CSS, and JavaScript. It features a company introduction, industrial image gallery, oil and gas service showcases, company overview, partner logos, blog highlights, location map, contact call-to-action, and a detailed footer. Includes image hover effects, interactive navigation styling, and responsive layouts for mobile and desktop screens.",
+  technologies: [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "Font Awesome",
+    "Google Fonts",
+  ],
+  github:
+    "https://github.com/salmanfarshi-dev/Petroil",
+  live:
+    "https://salmanfarshi-dev.github.io/Petroil/",
+  thumbnail: "/landing (11).png",
+  featured: false,
+  isStatic: true,
+},
   {
     id: "matching-game-static",
     slug: "matching-game",
