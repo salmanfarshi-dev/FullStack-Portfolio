@@ -681,18 +681,37 @@ const PortfolioHome = () => {
      SAME-PAGE SMOOTH SCROLL
   ========================================= */
 
-  const scrollToSection = (sectionId) => {
+
+
+const scrollToSection = (sectionId) => {
+  // Close mobile menu first
+  setMenuOpen(false);
+
+  // Wait for mobile menu closing animation
+  const delay = menuOpen ? 280 : 0;
+
+  window.setTimeout(() => {
     const section = document.getElementById(sectionId);
 
-    if (section) {
-      section.scrollIntoView({
-        behavior: "smooth",
-        block: "start",
-      });
+    if (!section) {
+      console.warn(`Section not found: ${sectionId}`);
+      return;
     }
 
-    setMenuOpen(false);
-  };
+    // Account for the fixed navbar height
+    const navbarOffset = 88;
+
+    const sectionPosition =
+      section.getBoundingClientRect().top + window.scrollY;
+
+    window.scrollTo({
+      top: sectionPosition - navbarOffset,
+      behavior: "smooth",
+    });
+  }, delay);
+};
+
+
 
   /* =========================================
      CONTACT FORM
@@ -876,6 +895,7 @@ const PortfolioHome = () => {
                 {navLinks.map((link, index) => (
                   <motion.button
                     key={link.target}
+                       type="button"
                     initial={{ opacity: 0, x: -12 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: index * 0.04 }}
