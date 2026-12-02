@@ -25,7 +25,9 @@ import ActivityLogs from "./pages/admin/ActivityLogs";
 import Resume from "./pages/admin/Resume";
 import Profile from "./pages/admin/Profile";
 import WebsiteSettings from "./pages/admin/WebsiteSettings";
-import AdminPlaceholder from "./pages/admin/AdminPlaceholder";
+import SEO from "./pages/admin/SEO";
+import Backups from "./pages/admin/Backups";
+import SEOManager from "./components/SEOManager";
 import AnalyticsTracker from "./components/AnalyticsTracker";
 import ProjectDetails from "./pages/ProjectDetails";
 import PortfolioHome from "./pages/PortfolioHome";
@@ -35,6 +37,7 @@ const App = () => {
     <BrowserRouter>
       <AuthProvider>
         <AnalyticsTracker />
+        <SEOManager />
         <Routes>
           {/* Public Portfolio */}
           <Route path="/" element={<PortfolioHome />} />
@@ -63,9 +66,9 @@ const App = () => {
               <Route path="/admin/analytics" element={<Analytics />} />
               <Route path="/admin/activity-logs" element={<ActivityLogs />} />
               <Route path="/admin/resume" element={<Resume />} />
-              <Route path="/admin/seo" element={<AdminPlaceholder title="SEO Settings" description="Manage search engine metadata and portfolio discoverability." />} />
+              <Route path="/admin/seo" element={<SEO />} />
               <Route path="/admin/settings" element={<WebsiteSettings />} />
-              <Route path="/admin/backups" element={<AdminPlaceholder title="Backups" description="Manage portfolio data backup and restore options." />} />
+              <Route path="/admin/backups" element={<Backups />} />
               <Route path="/admin/profile" element={<Profile />} />
             </Route>
           </Route>
