@@ -1,5 +1,5 @@
 
-import apiRequest from "../../services/api";
+import apiRequest from "./api";
 
 export const getAdminHero = () => apiRequest("/hero/admin");
 

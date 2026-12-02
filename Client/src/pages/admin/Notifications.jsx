@@ -17,6 +17,7 @@ const Notifications = () => {
   const [loading, setLoading] = useState(true);
   const [filter, setFilter] = useState("all");
   const [actionLoading, setActionLoading] = useState(null);
+  const [error, setError] = useState("");
 
   const request = async (url, options = {}) => {
     const response = await fetch(url, {
@@ -51,7 +52,9 @@ const Notifications = () => {
         : data.notifications || data.data || [];
 
       setNotifications(result);
+      setError("");
     } catch (error) {
+      setError(error.message || "Could not load notifications. Please refresh.");
       console.error("Fetch notifications:", error);
     } finally {
       setLoading(false);
@@ -243,6 +246,13 @@ const Notifications = () => {
           Refresh
         </button>
       </div>
+
+      {error && (
+        <div role="alert" className="flex items-start justify-between gap-3 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-300">
+          <span>{error}</span>
+          <button type="button" onClick={fetchNotifications} className="shrink-0 font-semibold underline">Try again</button>
+        </div>
+      )}
 
       {/* Statistics */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
